@@ -1,0 +1,765 @@
+
+/* =========================================
+   PRINCIPAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: #F3F6F8;
+    color: #1E293B;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav_container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.logo-image {
+    display: block;
+    width: 145px;
+    height: 82px;
+    object-fit: contain;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1E293B;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #0D5C56;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+main {
+    flex: 1;
+    max-width: 1040px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+}
+
+.objetivo {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 3.5rem;
+}
+
+.objetivo h1 {
+    font-size: 2.35rem;
+    font-weight: 800;
+    color: #0A2540;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+}
+
+.objetivo p {
+    font-size: 1.05rem;
+    color: #475569;
+}
+
+
+/* =========================================
+   DICAS DE USO
+========================================= */
+
+.expandir_sessao {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.sessao_dica {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.sessao_dica h2 {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #0A2540;
+    margin-bottom: 0.4rem;
+}
+
+.sessao_dica p {
+    color: #475569;
+    font-size: 0.98rem;
+}
+
+.box_lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.box_abrir {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.03);
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.box_abrir[open] {
+    border-color: #0F766E;
+}
+
+.box_titulo {
+    list-style: none;
+    padding: 1.15rem 1.5rem;
+    font-weight: 700;
+    font-size: 1.02rem;
+    color: #0A2540;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+}
+
+.box_titulo::-webkit-details-marker {
+    display: none;
+}
+
+.seta_box {
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #0F766E;
+    border-bottom: 2px solid #0F766E;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+    flex-shrink: 0;
+    margin-left: 1rem;
+}
+
+.box_abrir[open] .seta_box {
+    transform: rotate(-135deg);
+}
+
+.txt_box {
+    padding: 1rem 1.5rem 1.25rem;
+    color: #475569;
+    font-size: 0.95rem;
+    border-top: 1px solid #E2E8F0;
+}
+
+
+/* =========================================
+   TÍTULO DAS FERRAMENTAS
+========================================= */
+
+.titulo_ferramentas {
+    text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 2.5rem;
+}
+
+.titulo_ferramentas h2 {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #0A2540;
+}
+
+
+/* =========================================
+   QUADRO DE FERRAMENTAS
+========================================= */
+
+.quadro_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.quadro {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid #E2E8F0;
+    box-shadow:
+        0 10px 25px -5px rgba(10, 37, 64, 0.06),
+        0 8px 10px -6px rgba(10, 37, 64, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.quadro:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 30px -10px rgba(10, 37, 64, 0.12);
+}
+
+
+/* =========================================
+   ÍCONE, TÍTULO E DICA
+========================================= */
+
+.quadro_icone {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.desenho_icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.titulo_icone {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0A2540;
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* =========================================
+   DICA I
+========================================= */
+
+.dica_i {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.btn_i {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1.5px solid #94A3B8;
+    background: transparent;
+    color: #64748B;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn_i:hover,
+.btn_i:focus-visible {
+    border-color: #0F766E;
+    color: #0F766E;
+    background-color: #E6F4F1;
+}
+
+.btn_i_pop {
+    position: absolute;
+    bottom: calc(100% + 10px);
+    right: 0;
+    width: 240px;
+    background-color: #0A2540;
+    color: #FFFFFF;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: all 0.2s ease;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.btn_i_pop::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 8px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: #0A2540 transparent transparent transparent;
+}
+
+.dica_i:hover .btn_i_pop,
+.dica_i:focus-within .btn_i_pop {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   LISTA DE INFORMAÇÕES
+========================================= */
+
+.dica_lista {
+    list-style: none;
+    margin-bottom: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.dica_lista li {
+    position: relative;
+    padding-left: 1.15rem;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.dica_lista li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #0F766E;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   BOTÃO CALCULADORA
+========================================= */
+
+.btn_calculadora {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #0F766E;
+    color: #FFFFFF;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.85rem 1.25rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn_calculadora:hover {
+    background-color: #0D5C56;
+}
+
+
+/* =========================================
+   MODAIS
+========================================= */
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: rgba(10, 37, 64, 0.55);
+    backdrop-filter: blur(4px);
+}
+
+.modal-backdrop[hidden] {
+    display: none !important;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 480px;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid #E2E8F0;
+    box-shadow:
+        0 10px 25px -5px rgba(10, 37, 64, 0.06),
+        0 8px 10px -6px rgba(10, 37, 64, 0.04);
+}
+
+
+/* =========================================
+   CABEÇALHO DO MODAL
+========================================= */
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.modal-header h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0A2540;
+    margin: 0;
+}
+
+.modal-close {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    color: #0A2540;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.2rem 0.6rem;
+    transition: background-color 0.2s ease;
+}
+
+.modal-close:hover {
+    background-color: #F1F5F9;
+}
+
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.modal-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    color: #0A2540;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #0A2540;
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #0A2540;
+    box-shadow: 0 0 0 3px rgba(10, 37, 64, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   BOTÕES DAS CALCULADORAS
+========================================= */
+
+.btn-primary {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #0F766E;
+    color: #FFFFFF;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.85rem 1.25rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0D5C56;
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   RESULTADO
+========================================= */
+
+.result-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+}
+
+.result-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    color: #0A2540;
+    font-size: 0.95rem;
+}
+
+.result-row strong {
+    color: #0A2540;
+}
+
+.result-row.highlight {
+    padding-top: 1rem;
+    border-top: 1px solid #E2E8F0;
+}
+
+.result-row.highlight strong {
+    color: #0A2540;
+    font-size: 1.2rem;
+}
+
+
+/* =========================================
+   FOCO DE ACESSIBILIDADE
+========================================= */
+
+nav a:focus-visible,
+.btn_calculadora:focus-visible,
+.btn-primary:focus-visible,
+.modal-close:focus-visible,
+.box_titulo:focus-visible {
+    outline: 3px solid #0F766E;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .quadro_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav_container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .objetivo h1 {
+        font-size: 1.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo-image {
+        width: 112px;
+        height: 64px;
+    }
+
+    main {
+        padding: 2.5rem 1rem 3rem;
+    }
+
+    .modal-box {
+        padding: 1.5rem;
+    }
+
+    .modal-header h3 {
+        font-size: 1.1rem;
+    }
+
+    .quadro {
+        padding: 1.5rem;
+    }
+}
+
+/* =========================================
+   LISTA DE DESPESAS
+========================================= */
+
+#lista-despesas {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.despesa-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid #E2E8F0;
+    color: #475569;
+    font-size: 0.92rem;
+}
+
+.btn-remover {
+    flex-shrink: 0;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 0.35rem 0.6rem;
+    background: #FFFFFF;
+    color: #B42318;
+    cursor: pointer;
+    font-size: 0.82rem;
+}
+
+.btn-remover:hover {
+    background: #FEF3F2;
+}
+
+#sobre {
+    padding: 1.5rem;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+}
+
+.modal-backdrop {
+    overscroll-behavior: contain;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgba(23, 107, 58, 0.28);
+    outline-offset: 2px;
+}
+
+
+/* =========================================
+   RESUMO DOS DADOS INFORMADOS
+========================================= */
+
+.result-inputs {
+    margin-bottom: 1rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.result-inputs-title {
+    display: block;
+    margin-bottom: 0.55rem;
+    color: #0A2540;
+    font-size: 0.95rem;
+}
+
+.result-input-row {
+    padding: 0.35rem 0;
+    color: #64748B;
+    font-size: 0.9rem;
+}
+
+.result-input-row strong {
+    color: #334155;
+    text-align: right;
+}
+
+
+/* =========================================
+   IDENTIDADE VISUAL VERDE OPTA+
+========================================= */
+:root {
+    --opta-verde-escuro: #0D5C56;
+    --opta-verde: #0F766E;
+    --opta-verde-claro: #0F766E;
+    --opta-verde-suave: #E6F4F1;
+    --opta-fundo: #F3F6F8;
+}
+
+/* Rodapé com a marca */
+footer {
+    width: 100%;
+    padding: 1.5rem 1.25rem;
+    background: #FFFFFF;
+    border-top: 1px solid #E2E8F0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    text-align: center;
+}
+
+footer p {
+    color: #64748B;
+    font-size: 0.88rem;
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    footer {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 1.25rem 1rem;
+    }
+}
