@@ -1,0 +1,648 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Opta+Soluções | Praticidade, Facilidade e Eficiência</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="nav_container">
+
+            <a href="#inicio" class="logo-link" aria-label="Opta+Soluções">
+                <img class="logo-image" src="assets/logo-opta-verde.png" alt="Opta+ Soluções">
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="#inicio" class="active">Início</a></li>
+                    <li><a href="#faq">Dicas &amp; Ajuda</a></li>
+                    <li><a href="#ferramentas">Ferramentas</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Apresentação -->
+        <section id="inicio" class="objetivo">
+
+            <h1>Tenha praticidade, facilidade e eficiência em um só lugar!</h1>
+
+            <p>
+                Nosso portal foi desenvolvido para simplificar seu dia a dia
+                e facilitar sua vida financeira. Calcule descontos, simule
+                parcelas, planeje investimentos e divida despesas de maneira
+                rápida, simples e descomplicada.
+            </p>
+
+        </section>
+
+        <!-- Seção Expansível (Accordion) -->
+        <section id="faq" class="expandir_sessao">
+
+            <div class="sessao_dica">
+                <h2>Dicas de Uso e Funcionamento</h2>
+
+                <p>
+                    Clique nos tópicos abaixo para expandir e conferir como
+                    aproveitar ao máximo cada ferramenta.
+                </p>
+            </div>
+
+            <div class="box_lista">
+
+                <details class="box_abrir" open>
+
+                    <summary class="box_titulo">
+                        <span>Como funciona o Calculadora de Desconto?</span>
+                        <span class="seta_box" aria-hidden="true"></span>
+                    </summary>
+
+                    <div class="txt_box">
+                        <p>
+                            Informe o preço original do produto e o percentual de desconto.
+                            A calculadora encontra primeiro o valor do desconto e depois
+                            subtrai esse valor do preço original.
+                        </p>
+                        <p><strong>Como o cálculo é feito:</strong></p>
+                        <p>Desconto em reais = preço original × percentual ÷ 100.</p>
+                        <p>Preço final = preço original − desconto em reais.</p>
+                        <p><strong>Exemplo:</strong> um produto de R$ 200,00 com 10% de desconto:
+                            R$ 200,00 × 10 ÷ 100 = R$ 20,00 de economia.
+                            Portanto, R$ 200,00 − R$ 20,00 = R$ 180,00 a pagar.</p>
+                    </div>
+
+                </details>
+
+                <details class="box_abrir">
+
+                    <summary class="box_titulo">
+                        <span>Quando usar o Divisor de Despesas?</span>
+                        <span class="seta_box" aria-hidden="true"></span>
+                    </summary>
+
+                    <div class="txt_box">
+                        <p>
+                            Adicione cada despesa com uma descrição e seu valor.
+                            Depois, informe quantas pessoas vão dividir a conta.
+                            O sistema soma todas as despesas e divide o total igualmente.
+                        </p>
+                        <p><strong>Como o cálculo é feito:</strong></p>
+                        <p>Total das despesas = despesa 1 + despesa 2 + demais despesas.</p>
+                        <p>Valor por pessoa = total das despesas ÷ quantidade de pessoas.</p>
+                        <p><strong>Exemplo:</strong> despesas de R$ 60,00 e R$ 90,00
+                            somam R$ 150,00. Dividindo entre 3 pessoas:
+                            R$ 150,00 ÷ 3 = R$ 50,00 para cada pessoa.</p>
+                    </div>
+
+                </details>
+
+                <details class="box_abrir">
+
+                    <summary class="box_titulo">
+                        <span>Como calcular parcelas com e sem juros?</span>
+                        <span class="seta_box" aria-hidden="true"></span>
+                    </summary>
+
+                    <div class="txt_box">
+                        <p>
+                            Informe o valor da compra, a quantidade de parcelas e a taxa
+                            de juros ao mês. Sem juros, o valor é dividido igualmente.
+                            Com juros, a calculadora usa o sistema de amortização Price,
+                            que mantém o valor das parcelas fixo.
+                        </p>
+                        <p><strong>Como o cálculo é feito:</strong></p>
+                        <p>Sem juros: parcela = valor da compra ÷ quantidade de parcelas.</p>
+                        <p>Com juros: parcela = valor da compra × taxa ÷ [1 − (1 + taxa)<sup>−n</sup>].</p>
+                        <p>Nessa fórmula, a taxa deve estar em formato decimal (por exemplo,
+                            2% = 0,02) e <strong>n</strong> é a quantidade de parcelas.
+                            O total pago é o valor da parcela × quantidade de parcelas.</p>
+                        <p><strong>Exemplo sem juros:</strong> R$ 600,00 em 6 parcelas:
+                            R$ 600,00 ÷ 6 = 6 parcelas de R$ 100,00.</p>
+                    </div>
+
+                </details>
+
+                <details class="box_abrir">
+
+                    <summary class="box_titulo">
+                        <span>Como interpretar o Simulador de Investimentos?</span>
+                        <span class="seta_box" aria-hidden="true"></span>
+                    </summary>
+
+                    <div class="txt_box">
+                        <p>
+                            Informe o valor inicial, o aporte mensal, a rentabilidade
+                            estimada ao mês e o prazo em meses. A simulação considera
+                            juros compostos e que cada aporte mensal é realizado no
+                            fim do mês.
+                        </p>
+                        <p><strong>Como o cálculo é feito:</strong></p>
+                        <p>Montante do valor inicial = investimento inicial × (1 + taxa)<sup>meses</sup>.</p>
+                        <p>Montante dos aportes = aporte mensal × {[(1 + taxa)<sup>meses</sup> − 1] ÷ taxa}.</p>
+                        <p>Montante final = montante do valor inicial + montante dos aportes.</p>
+                        <p>Total investido = investimento inicial + (aporte mensal × meses).</p>
+                        <p>Rendimento = montante final − total investido.</p>
+                        <p>A taxa deve estar em formato decimal (por exemplo, 1% = 0,01).
+                            Se a taxa for zero, não há rendimento: soma-se apenas o valor inicial
+                            aos aportes mensais.</p>
+                        <p><strong>Exemplo:</strong> R$ 1.000,00 iniciais, sem aportes e sem
+                            rendimento, durante 2 meses: o total investido e o montante final
+                            permanecem em R$ 1.000,00.</p>
+                    </div>
+
+                </details>
+
+            </div>
+
+        </section>
+
+        <!-- Título das Ferramentas -->
+        <section id="ferramentas" class="titulo_ferramentas">
+            <h2>Nossas Ferramentas</h2>
+        </section>
+
+        <!-- Cartões das Calculadoras -->
+        <section class="quadro_grid">
+
+            <!-- Cartão 1: Calculadora de Desconto -->
+            <article class="quadro">
+
+                <div>
+
+                    <div class="quadro_icone">
+
+                        <div class="desenho_icone" aria-hidden="true">
+
+                            <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                                <line x1="8" y1="6" x2="16" y2="6"/>
+                                <line x1="16" y1="14" x2="8" y2="18"/>
+                                <circle cx="9" cy="14" r="1"/>
+                                <circle cx="15" cy="18" r="1"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h2 class="titulo_icone">
+                            Calculadora de Desconto
+                        </h2>
+
+                        <div class="dica_i">
+
+                            <button type="button" class="btn_i"
+                                aria-label="Dica sobre Calculadora de Desconto">
+                                i
+                            </button>
+
+                            <div class="btn_i_pop" role="tooltip">
+                                <strong>Dica:</strong>
+                                Informe o preço original e a porcentagem
+                                de desconto para ver na hora quanto você
+                                vai economizar.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="dica_lista">
+                        <li>Calcule descontos de forma rápida e prática.</li>
+
+                        <li>
+                            Descubra o valor economizado e o preço final
+                            em poucos segundos.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button type="button" class="btn_calculadora"
+                    data-modal-target="modal-desconto">
+                    Acessar Calculadora
+                </button>
+
+            </article>
+
+            <!-- Cartão 2: Divisor de Despesas -->
+            <article class="quadro">
+
+                <div>
+
+                    <div class="quadro_icone">
+
+                        <div class="desenho_icone" aria-hidden="true">
+
+                            <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h2 class="titulo_icone">
+                            Divisor de Despesas
+                        </h2>
+
+                        <div class="dica_i">
+
+                            <button type="button" class="btn_i"
+                                aria-label="Dica sobre Divisor de Despesas">
+                                i
+                            </button>
+
+                            <div class="btn_i_pop" role="tooltip">
+                                <strong>Dica:</strong>
+                                Ideal para viagens, churrascos ou contas
+                                da casa. Adicione o total e divida igualmente
+                                entre os participantes.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="dica_lista">
+                        <li>Divida as despesas de forma rápida e justa.</li>
+
+                        <li>
+                            Calcule automaticamente quanto cada pessoa deve
+                            pagar e facilite a organização de gastos
+                            compartilhados.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button type="button" class="btn_calculadora"
+                    data-modal-target="modal-despesas">
+                    Acessar Calculadora
+                </button>
+
+            </article>
+
+            <!-- Cartão 3: Divisor de Parcelas -->
+            <article class="quadro">
+
+                <div>
+
+                    <div class="quadro_icone">
+
+                        <div class="desenho_icone" aria-hidden="true">
+
+                            <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                                <line x1="2" y1="10" x2="22" y2="10"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h2 class="titulo_icone">
+                            Divisor de Parcelas
+                        </h2>
+
+                        <div class="dica_i">
+
+                            <button type="button" class="btn_i"
+                                aria-label="Dica sobre Divisor de Parcelas">
+                                i
+                            </button>
+
+                            <div class="btn_i_pop" role="tooltip">
+                                <strong>Dica:</strong>
+                                Ideal para compras parceladas. Informe
+                                o valor total e a quantidade de parcelas
+                                para organizar seus pagamentos.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="dica_lista">
+                        <li>
+                            Divida o valor de suas compras em parcelas
+                            de forma rápida e prática.
+                        </li>
+
+                        <li>
+                            Descubra o valor de cada prestação e organize
+                            melhor seu planejamento financeiro.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button type="button" class="btn_calculadora"
+                    data-modal-target="modal-parcelas">
+                    Acessar Calculadora
+                </button>
+
+            </article>
+
+            <!-- Cartão 4: Simulador de Investimentos -->
+            <article class="quadro">
+
+                <div>
+
+                    <div class="quadro_icone">
+
+                        <div class="desenho_icone" aria-hidden="true">
+
+                            <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <line x1="18" y1="20" x2="18" y2="10"/>
+                                <line x1="12" y1="20" x2="12" y2="4"/>
+                                <line x1="6" y1="20" x2="6" y2="14"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h2 class="titulo_icone">
+                            Simulador de Investimentos
+                        </h2>
+
+                        <div class="dica_i">
+
+                            <button type="button" class="btn_i"
+                                aria-label="Dica sobre Simulador de Investimentos">
+                                i
+                            </button>
+
+                            <div class="btn_i_pop" role="tooltip">
+                                <strong>Dica:</strong>
+                                Defina um aporte inicial, valores mensais
+                                e a taxa de juros para projetar o crescimento
+                                do seu patrimônio.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="dica_lista">
+                        <li>
+                            Simule seus investimentos e descubra quanto
+                            seu dinheiro pode render ao longo do tempo.
+                        </li>
+
+                        <li>
+                            Compare resultados, estime seus ganhos e planeje
+                            melhor seu futuro financeiro.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button type="button" class="btn_calculadora"
+                    data-modal-target="modal-investimentos">
+                    Acessar Calculadora
+                </button>
+
+            </article>
+
+            
+
+        </section>
+
+
+
+        <!-- MODAL 1: CALCULADORA DE DESCONTO -->
+        <div id="modal-desconto" class="modal-backdrop" role="dialog"
+            aria-modal="true" aria-labelledby="title-modal-desconto" hidden>
+            <div class="modal-box">
+                <div class="modal-header">
+                    <h3 id="title-modal-desconto">Calculadora de Desconto</h3>
+                    <button type="button" class="modal-close" data-modal-close
+                        aria-label="Fechar janela">&times;</button>
+                </div>
+
+                <form class="modal-body" id="form-desconto">
+                    <div class="form-group">
+                        <label for="desc-valor">Preço original (R$)</label>
+                        <input type="number" id="desc-valor" min="0" step="0.01"
+                            placeholder="Ex.: 250,00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="desc-percent">Desconto (%)</label>
+                        <input type="number" id="desc-percent" min="0" max="100"
+                            step="0.1" placeholder="Ex.: 15" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Calcular desconto</button>
+                    <div class="result-box" aria-live="polite">
+                        <div class="result-inputs" id="resumo-desc" aria-label="Dados informados"></div>
+                        <div class="result-row">
+                            <span>Valor economizado:</span>
+                            <strong id="out-desc-economia">R$ 0,00</strong>
+                        </div>
+                        <div class="result-row highlight">
+                            <span>Preço final:</span>
+                            <strong id="out-desc-final">R$ 0,00</strong>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- MODAL 2: DIVISOR DE DESPESAS -->
+        <div id="modal-despesas" class="modal-backdrop" role="dialog"
+            aria-modal="true" aria-labelledby="title-modal-despesas" hidden>
+            <div class="modal-box">
+                <div class="modal-header">
+                    <h3 id="title-modal-despesas">Divisor de Despesas</h3>
+                    <button type="button" class="modal-close" data-modal-close
+                        aria-label="Fechar janela">&times;</button>
+                </div>
+
+                <form class="modal-body" id="form-despesas">
+                    <div class="form-group">
+                        <label for="desp-descricao">Descrição da despesa</label>
+                        <input type="text" id="desp-descricao"
+                            placeholder="Ex.: Restaurante">
+                    </div>
+                    <div class="form-group">
+                        <label for="desp-valor">Valor da despesa (R$)</label>
+                        <input type="number" id="desp-valor" min="0.01"
+                            step="0.01" placeholder="Ex.: 150,00">
+                    </div>
+                    <button type="button" class="btn-primary" id="btn-adicionar-despesa">
+                        Adicionar despesa
+                    </button>
+
+                    <div class="result-box">
+                        <strong>Despesas adicionadas:</strong>
+                        <div id="lista-despesas" aria-live="polite">
+                            <p>Nenhuma despesa adicionada.</p>
+                        </div>
+                        <div class="result-row highlight">
+                            <span>Total acumulado:</span>
+                            <strong id="out-desp-total">R$ 0,00</strong>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="desp-pessoas">Quantidade de pessoas</label>
+                        <input type="number" id="desp-pessoas" min="1"
+                            step="1" placeholder="Ex.: 4" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Dividir despesas</button>
+                    <div class="result-box" id="res-despesas" aria-live="polite">
+                        <div class="result-inputs" id="resumo-desp" aria-label="Dados informados"></div>
+                        <div class="result-row highlight">
+                            <span>Valor por pessoa:</span>
+                            <strong id="out-desp-pessoa">R$ 0,00</strong>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- MODAL 3: DIVISOR DE PARCELAS -->
+        <div id="modal-parcelas" class="modal-backdrop" role="dialog"
+            aria-modal="true" aria-labelledby="title-modal-parcelas" hidden>
+            <div class="modal-box">
+                <div class="modal-header">
+                    <h3 id="title-modal-parcelas">Divisor de Parcelas</h3>
+                    <button type="button" class="modal-close" data-modal-close
+                        aria-label="Fechar janela">&times;</button>
+                </div>
+
+                <form class="modal-body" id="form-parcelas">
+                    <div class="form-group">
+                        <label for="parc-valor">Valor da compra (R$)</label>
+                        <input type="number" id="parc-valor" min="0.01"
+                            step="0.01" placeholder="Ex.: 1200,00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="parc-qtd">Quantidade de parcelas</label>
+                        <input type="number" id="parc-qtd" min="1" max="120"
+                            step="1" placeholder="Ex.: 12" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="parc-juros">Juros ao mês (%)</label>
+                        <input type="number" id="parc-juros" min="0"
+                            step="0.01" placeholder="Ex.: 1,5" value="0" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Calcular parcelas</button>
+                    <div class="result-box" aria-live="polite">
+                        <div class="result-inputs" id="resumo-parc" aria-label="Dados informados"></div>
+                        <div class="result-row">
+                            <span>Valor de cada parcela:</span>
+                            <strong id="out-parc-mensal">R$ 0,00</strong>
+                        </div>
+                        <div class="result-row highlight">
+                            <span>Total a pagar:</span>
+                            <strong id="out-parc-total">R$ 0,00</strong>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- MODAL 4: SIMULADOR DE INVESTIMENTOS -->
+        <div id="modal-investimentos" class="modal-backdrop" role="dialog"
+            aria-modal="true" aria-labelledby="title-modal-investimentos" hidden>
+            <div class="modal-box">
+                <div class="modal-header">
+                    <h3 id="title-modal-investimentos">Simulador de Investimentos</h3>
+                    <button type="button" class="modal-close" data-modal-close
+                        aria-label="Fechar janela">&times;</button>
+                </div>
+
+                <form class="modal-body" id="form-investimentos">
+                    <div class="form-group">
+                        <label for="inv-inicial">Investimento inicial (R$)</label>
+                        <input type="number" id="inv-inicial" min="0"
+                            step="0.01" placeholder="Ex.: 1000,00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inv-mensal">Aporte mensal (R$)</label>
+                        <input type="number" id="inv-mensal" min="0"
+                            step="0.01" placeholder="Ex.: 300,00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inv-taxa">Rentabilidade mensal (%)</label>
+                        <input type="number" id="inv-taxa" min="0"
+                            step="0.01" placeholder="Ex.: 0,8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inv-meses">Prazo em meses</label>
+                        <input type="number" id="inv-meses" min="1" max="600"
+                            step="1" placeholder="Ex.: 24" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Simular investimento</button>
+                    <div class="result-box" aria-live="polite">
+                        <div class="result-inputs" id="resumo-inv" aria-label="Dados informados"></div>
+                        <div class="result-row">
+                            <span>Total investido:</span>
+                            <strong id="out-inv-aplicado">R$ 0,00</strong>
+                        </div>
+                        <div class="result-row">
+                            <span>Rendimentos:</span>
+                            <strong id="out-inv-juros">R$ 0,00</strong>
+                        </div>
+                        <div class="result-row highlight">
+                            <span>Montante final:</span>
+                            <strong id="out-inv-total">R$ 0,00</strong>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="sessao_dica" style="margin-top: 5rem;">
+            <h2>Sobre </h2>
+            <p>Ferramentas práticas e intuitivas para facilitar a organização, o planejamento e o controle financeiro no dia a dia.</p>
+            <p>Este site foi desenvolvido como projeto final do curso de Programação Web, aplicando na prática os conhecimentos  que estão sendo adquiridos em HTML, CSS e JavaScript.</p>
+        </section>
+
+    </main>
+    <footer>
+        <div>
+            <p>
+                Desenvolvido por Denilson Oliveira <a href="https://github.com/d3nilson/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/github.png" width="25"class="imagem-centralizada" alt="icone GitHub"  ></a>
+            </p>
+            <p>&copy; 2026 Opta+Soluções. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
